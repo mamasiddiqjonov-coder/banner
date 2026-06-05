@@ -1,0 +1,138 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans, sans-serif">
+  <defs>
+    <!-- Background gradient -->
+    <radialGradient id="bg" cx="50%" cy="32%" r="85%">
+      <stop offset="0%" stop-color="#7d1116"/>
+      <stop offset="55%" stop-color="#5a0a0e"/>
+      <stop offset="100%" stop-color="#360406"/>
+    </radialGradient>
+    <!-- Gold foil gradient -->
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbef9f"/>
+      <stop offset="28%" stop-color="#f3d063"/>
+      <stop offset="55%" stop-color="#d9a82e"/>
+      <stop offset="78%" stop-color="#f6dd7a"/>
+      <stop offset="100%" stop-color="#b8861f"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8861f"/>
+      <stop offset="25%" stop-color="#f7df80"/>
+      <stop offset="50%" stop-color="#d9a82e"/>
+      <stop offset="75%" stop-color="#fbef9f"/>
+      <stop offset="100%" stop-color="#b8861f"/>
+    </linearGradient>
+    <radialGradient id="emblem" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#8d1419"/>
+      <stop offset="100%" stop-color="#4a070a"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+
+  <!-- Subtle texture dots -->
+  <g fill="#ffffff" opacity="0.025">
+    <circle cx="140" cy="400" r="3"/><circle cx="940" cy="520" r="3"/>
+    <circle cx="240" cy="1500" r="3"/><circle cx="860" cy="1620" r="3"/>
+    <circle cx="540" cy="1750" r="3"/><circle cx="120" cy="980" r="3"/>
+    <circle cx="980" cy="1080" r="3"/>
+  </g>
+
+  <!-- Ornamental double frame -->
+  <rect x="46" y="46" width="988" height="1828" fill="none" stroke="url(#goldH)" stroke-width="6"/>
+  <rect x="66" y="66" width="948" height="1788" fill="none" stroke="url(#goldH)" stroke-width="2" opacity="0.7"/>
+
+  <!-- Corner flourishes -->
+  <g stroke="url(#goldH)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M90 150 Q90 90 150 90"/>
+    <path d="M990 150 Q990 90 930 90"/>
+    <path d="M90 1770 Q90 1830 150 1830"/>
+    <path d="M990 1770 Q990 1830 930 1830"/>
+  </g>
+  <g fill="url(#gold)">
+    <circle cx="120" cy="120" r="7"/><circle cx="960" cy="120" r="7"/>
+    <circle cx="120" cy="1800" r="7"/><circle cx="960" cy="1800" r="7"/>
+  </g>
+
+  <!-- ===== LOGO EMBLEM ===== -->
+  <g filter="url(#soft)">
+    <circle cx="540" cy="290" r="132" fill="url(#emblem)" stroke="url(#gold)" stroke-width="6"/>
+    <circle cx="540" cy="290" r="112" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.65"/>
+  </g>
+  <!-- Spool + needle & thread icon -->
+  <g transform="translate(540,272)" stroke="url(#gold)" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- needle -->
+    <line x1="-48" y1="40" x2="40" y2="-44"/>
+    <circle cx="44" cy="-48" r="9" fill="none"/>
+    <!-- thread loop -->
+    <path d="M44 -48 q40 18 8 50 q-30 30 -64 8" stroke-width="4"/>
+    <!-- spool of thread -->
+    <g transform="translate(-2,46)">
+      <rect x="-34" y="-6" width="68" height="34" rx="6" fill="url(#gold)" stroke="none"/>
+      <line x1="-26" y1="0" x2="26" y2="0" stroke="#7d1116" stroke-width="3"/>
+      <line x1="-26" y1="9" x2="26" y2="9" stroke="#7d1116" stroke-width="3"/>
+      <line x1="-26" y1="18" x2="26" y2="18" stroke="#7d1116" stroke-width="3"/>
+    </g>
+  </g>
+  <text x="540" y="372" text-anchor="middle" fill="url(#gold)" font-size="22" font-weight="700" letter-spacing="6">ATELIER</text>
+
+  <!-- Kicker -->
+  <g>
+    <line x1="330" y1="500" x2="450" y2="500" stroke="url(#goldH)" stroke-width="2"/>
+    <line x1="630" y1="500" x2="750" y2="500" stroke="url(#goldH)" stroke-width="2"/>
+    <text x="540" y="508" text-anchor="middle" fill="#f3d063" font-size="30" font-weight="600" letter-spacing="10">TIKUV USTAXONASI</text>
+  </g>
+
+  <!-- ===== HEADLINE ===== -->
+  <text x="540" y="650" text-anchor="middle" fill="url(#gold)" font-size="108" font-weight="800" letter-spacing="2" filter="url(#soft)">TIKUVCHILIKKA</text>
+  <text x="540" y="772" text-anchor="middle" fill="#fff7e6" font-size="120" font-weight="800" letter-spacing="6">QABUL!</text>
+
+  <!-- Divider ornament -->
+  <g transform="translate(540,852)">
+    <line x1="-220" y1="0" x2="-30" y2="0" stroke="url(#goldH)" stroke-width="3"/>
+    <line x1="30" y1="0" x2="220" y2="0" stroke="url(#goldH)" stroke-width="3"/>
+    <path d="M0 -16 L16 0 L0 16 L-16 0 Z" fill="url(#gold)"/>
+  </g>
+
+  <text x="540" y="940" text-anchor="middle" fill="#ffeccc" font-size="40" font-weight="500">Jamoamizga qo&#8217;shiling!</text>
+
+  <!-- ===== BENEFITS ===== -->
+  <g font-size="40" fill="#fff3df" font-weight="500">
+    <g transform="translate(230,1050)">
+      <path d="M0 -14 L14 0 L0 14 L-14 0 Z" fill="url(#gold)"/>
+      <text x="44" y="14">Tajribali va tajribasiz tikuvchilar</text>
+    </g>
+    <g transform="translate(230,1140)">
+      <path d="M0 -14 L14 0 L0 14 L-14 0 Z" fill="url(#gold)"/>
+      <text x="44" y="14">Qulay ish sharoiti va grafik</text>
+    </g>
+    <g transform="translate(230,1230)">
+      <path d="M0 -14 L14 0 L0 14 L-14 0 Z" fill="url(#gold)"/>
+      <text x="44" y="14">Yuqori va barqaror maosh</text>
+    </g>
+    <g transform="translate(230,1320)">
+      <path d="M0 -14 L14 0 L0 14 L-14 0 Z" fill="url(#gold)"/>
+      <text x="44" y="14">Bepul tushlik va transport</text>
+    </g>
+  </g>
+
+  <!-- Decorative scissors -->
+  <g transform="translate(540,1470)" stroke="url(#gold)" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9">
+    <circle cx="-46" cy="40" r="22"/>
+    <circle cx="46" cy="40" r="22"/>
+    <path d="M-30 24 L40 -52"/>
+    <path d="M30 24 L-40 -52"/>
+    <circle cx="0" cy="-2" r="4" fill="url(#gold)"/>
+  </g>
+
+  <!-- ===== CONTACT BAR ===== -->
+  <g filter="url(#soft)">
+    <rect x="120" y="1580" width="840" height="210" rx="28" fill="url(#gold)"/>
+    <rect x="132" y="1592" width="816" height="186" rx="22" fill="none" stroke="#7d1116" stroke-width="2" opacity="0.5"/>
+  </g>
+  <text x="540" y="1660" text-anchor="middle" fill="#5a0a0e" font-size="58" font-weight="800" letter-spacing="2">+998 90 123 45 67</text>
+  <text x="540" y="1726" text-anchor="middle" fill="#5a0a0e" font-size="34" font-weight="600">@sizning_brend  &#8226;  Toshkent sh.</text>
+</svg>
